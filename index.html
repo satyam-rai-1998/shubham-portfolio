@@ -21,7 +21,7 @@
   <link rel="canonical" href="https://shubham-srivastava.github.io/portfolio/" />
 
   <!-- ═══ PWA ═══ -->
-  <meta name="theme-color" content="#3b82f6" />
+  <meta name="theme-color" content="#16a34a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Shubham Srivastava" />
@@ -263,13 +263,13 @@
   <style>
     :root {
       --primary: #0f172a;
-      --accent: #3b82f6;
-      --accent2: #06b6d4;
+      --accent: #16a34a;
+      --accent2: #22c55e;
       --text: #e2e8f0;
       --muted: #94a3b8;
       --card: #1e293b;
       --border: #334155;
-      --gradient: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
+      --gradient: linear-gradient(135deg, #16a34a 0%, #22c55e 100%);
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -303,11 +303,11 @@
       min-height: 100vh;
       display: flex; align-items: center; justify-content: center;
       padding: 80px 5% 60px;
-      background: radial-gradient(ellipse at 50% 40%, #0d0d2e 0%, #08081a 60%, #0f172a 100%);
+      background: radial-gradient(ellipse at 50% 40%, #0a1f17 0%, #06140f 60%, #0f172a 100%);
       position: relative; overflow: hidden;
     }
     body.light .hero {
-      background: radial-gradient(ellipse at 50% 40%, #ede9fe 0%, #eef2ff 60%, #f8faff 100%);
+      background: radial-gradient(ellipse at 50% 40%, #dcfce7 0%, #f0fdf4 60%, #f7fef9 100%);
     }
     #hero-canvas {
       position: absolute; top: 0; left: 0;
@@ -316,23 +316,23 @@
     }
     .hero-ring {
       position: absolute; border-radius: 50%;
-      border: 1px solid rgba(124,58,237,0.18);
+      border: 1px solid rgba(5,150,105,0.18);
       animation: hero-ripple 6s linear infinite;
       pointer-events: none; z-index: 0;
       top: 0%; right: 0%;
       transform: translate(30%, -30%);
     }
-    body.light .hero-ring { border-color: rgba(109,40,217,0.12); }
+    body.light .hero-ring { border-color: rgba(4,120,87,0.12); }
     .hero-glow {
       position: absolute; top: -15%; right: -8%;
       transform: none;
       width: min(600px, 80vw); height: min(600px, 80vw); border-radius: 50%;
-      background: radial-gradient(circle, rgba(96,165,250,0.2) 0%, rgba(59,130,246,0.1) 30%, rgba(124,58,237,0.05) 55%, transparent 72%);
+      background: radial-gradient(circle, rgba(74,222,128,0.2) 0%, rgba(22,163,74,0.1) 30%, rgba(5,150,105,0.05) 55%, transparent 72%);
       pointer-events: none; z-index: 0;
       animation: glow-breathe 4s ease-in-out infinite;
     }
     body.light .hero-glow {
-      background: radial-gradient(circle, rgba(109,40,217,0.2) 0%, rgba(124,58,237,0.1) 35%, transparent 65%);
+      background: radial-gradient(circle, rgba(4,120,87,0.2) 0%, rgba(5,150,105,0.1) 35%, transparent 65%);
     }
     @keyframes glow-breathe {
       0%,100% { transform: translate(-50%,-50%) scale(1);    opacity:1; }
@@ -346,7 +346,7 @@
     .hero-brain-wrap svg { width: 100%; height: 100%; }
     body.light .hero-brain-wrap { opacity: 0.5; }
     .hero-brain-svg {
-      filter: drop-shadow(0 0 40px #7c3aed) drop-shadow(0 0 80px #3b82f6);
+      filter: drop-shadow(0 0 40px #059669) drop-shadow(0 0 80px #16a34a);
       animation: hbrain-pulse 4s ease-in-out infinite;
     }
     @keyframes hbrain-pulse {
@@ -368,13 +368,19 @@
       border: 3px solid transparent;
       background: var(--gradient) border-box;
       padding: 3px;
-      box-shadow: 0 0 40px rgba(59,130,246,0.3);
+      box-shadow: 0 0 40px rgba(22,163,74,0.3);
       animation: float 4s ease-in-out infinite;
+    }
+    .hero-photo-inner {
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
     }
     .hero-photo img {
       width: 100%; height: 100%;
-      border-radius: 50%;
       object-fit: cover;
+      object-position: center 12%;
+      transform: scale(1.0);
       display: block;
     }
     .photo-placeholder {
@@ -388,8 +394,8 @@
     .hero-text { flex: 1; }
     .hero-badge {
       display: inline-block;
-      background: rgba(59,130,246,0.15);
-      border: 1px solid rgba(59,130,246,0.3);
+      background: rgba(22,163,74,0.15);
+      border: 1px solid rgba(22,163,74,0.3);
       color: var(--accent);
       padding: 4px 14px; border-radius: 20px;
       font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em;
@@ -398,10 +404,10 @@
       user-select: none;
     }
     .hero-badge:hover {
-      background: rgba(59,130,246,0.28);
-      border-color: rgba(59,130,246,0.7);
+      background: rgba(22,163,74,0.28);
+      border-color: rgba(22,163,74,0.7);
       transform: translateY(-2px);
-      box-shadow: 0 4px 16px rgba(59,130,246,0.35);
+      box-shadow: 0 4px 16px rgba(22,163,74,0.35);
     }
     .hero-badge:active { transform: translateY(0); }
     .hero h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 800; line-height: 1.15; margin-bottom: 0.5rem; }
@@ -413,8 +419,8 @@
       padding: 12px 28px; border-radius: 8px; font-size: 0.95rem; font-weight: 600;
       text-decoration: none; cursor: pointer; border: none; transition: all .2s; display: inline-block;
     }
-    .btn-primary { background: var(--gradient); color: #fff; box-shadow: 0 4px 15px rgba(59,130,246,0.35); }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(59,130,246,0.5); }
+    .btn-primary { background: var(--gradient); color: #fff; box-shadow: 0 4px 15px rgba(22,163,74,0.35); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(22,163,74,0.5); }
     .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
     .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
     .hero-stats { display: flex; gap: 2.5rem; margin-top: 2.5rem; }
@@ -446,7 +452,7 @@
     .contact-item { display: flex; align-items: center; gap: 0.75rem; color: var(--muted); font-size: 0.9rem; }
     .contact-item a { color: var(--accent); text-decoration: none; }
     .contact-item a:hover { text-decoration: underline; }
-    .contact-icon { width: 36px; height: 36px; border-radius: 8px; background: rgba(59,130,246,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-icon { width: 36px; height: 36px; border-radius: 8px; background: rgba(22,163,74,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
     .contact-icon svg { width: 16px; height: 16px; color: var(--accent); }
     .about-highlights { display: grid; gap: 1rem; }
     .highlight-card {
@@ -457,8 +463,8 @@
     .highlight-card:hover { border-color: var(--accent); transform: translateX(4px); }
     .highlight-icon {
       width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
-      background: linear-gradient(135deg, rgba(59,130,246,0.18), rgba(6,182,212,0.18));
-      border: 1px solid rgba(59,130,246,0.25);
+      background: linear-gradient(135deg, rgba(22,163,74,0.18), rgba(34,197,94,0.18));
+      border: 1px solid rgba(22,163,74,0.25);
       display: flex; align-items: center; justify-content: center;
     }
     .highlight-icon svg { width: 22px; height: 22px; color: var(--accent); }
@@ -476,14 +482,14 @@
     .skill-category-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; }
     .skill-category-icon {
       width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0;
-      background: linear-gradient(135deg, #3b82f6, #06b6d4);
+      background: linear-gradient(135deg, #16a34a, #22c55e);
       display: flex; align-items: center; justify-content: center;
     }
     .skill-category-icon svg { width: 20px; height: 20px; color: #fff; }
     .skill-category h3 { font-size: 0.95rem; font-weight: 700; }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .skill-tag {
-      background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.2);
+      background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.2);
       color: var(--text); padding: 4px 12px; border-radius: 20px; font-size: 0.78rem;
     }
 
@@ -497,7 +503,7 @@
     .timeline-dot {
       position: absolute; left: -2.45rem; top: 0.3rem;
       width: 14px; height: 14px; border-radius: 50%;
-      background: var(--gradient); box-shadow: 0 0 10px rgba(59,130,246,0.5);
+      background: var(--gradient); box-shadow: 0 0 10px rgba(22,163,74,0.5);
     }
     .timeline-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 16px;
@@ -507,7 +513,7 @@
     .timeline-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem; }
     .timeline-role { font-size: 1.05rem; font-weight: 700; }
     .timeline-period {
-      background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.2);
+      background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.2);
       color: var(--accent); padding: 3px 10px; border-radius: 20px; font-size: 0.78rem; white-space: nowrap;
     }
     .timeline-company { color: var(--accent2); font-size: 0.9rem; margin-bottom: 1rem; }
@@ -526,13 +532,13 @@
     .project-title { font-size: 1rem; font-weight: 700; flex: 1; margin-right: 0.5rem; }
     .project-icon {
       width: 42px; height: 42px; border-radius: 10px; flex-shrink: 0;
-      background: linear-gradient(135deg, #3b82f6, #7c3aed);
+      background: linear-gradient(135deg, #16a34a, #059669);
       display: flex; align-items: center; justify-content: center;
     }
     .project-icon svg { width: 20px; height: 20px; color: #fff; }
     .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
     .project-tag {
-      background: rgba(6,182,212,0.1); border: 1px solid rgba(6,182,212,0.2);
+      background: rgba(34,197,94,0.1); border: 1px solid rgba(34,197,94,0.2);
       color: var(--accent2); padding: 2px 10px; border-radius: 20px; font-size: 0.73rem;
     }
     .project-desc { color: var(--muted); font-size: 0.86rem; line-height: 1.7; flex: 1; }
@@ -549,7 +555,8 @@
       transition: border-color .2s;
     }
     .cert-item:hover { border-color: var(--accent); }
-    .cert-badge { width: 40px; height: 40px; border-radius: 8px; background: var(--gradient); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem; }
+    .cert-badge { width: 40px; height: 40px; border-radius: 8px; background: var(--gradient); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem; color: #fff; }
+    .cert-badge svg { width: 20px; height: 20px; }
     .cert-info h4 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.15rem; }
     .cert-info p { font-size: 0.8rem; color: var(--muted); }
     .cert-info a { color: var(--accent); font-size: 0.78rem; text-decoration: none; }
@@ -597,11 +604,11 @@
     .theme-toggle { background: none; border: none; cursor: pointer; padding: 0; display: flex; align-items: center; }
     .toggle-track {
       width: 48px; height: 24px; border-radius: 12px;
-      background: #bfdbfe; border: 1px solid #93c5fd;
+      background: #bbf7d0; border: 1px solid #86efac;
       position: relative; display: flex; align-items: center;
       transition: background .35s, border-color .35s;
     }
-    body:not(.light) .toggle-track { background: #1e3358; border-color: #2d4a7a; }
+    body:not(.light) .toggle-track { background: #1c3a2e; border-color: #2f5d48; }
     .toggle-thumb {
       position: absolute; left: 2px;
       width: 20px; height: 20px; border-radius: 50%;
@@ -762,14 +769,14 @@
       width: 44px; height: 44px; border-radius: 50%;
       background: var(--gradient); color: #fff;
       border: none; cursor: pointer; font-size: 1.1rem; font-weight: 700;
-      box-shadow: 0 4px 15px rgba(59,130,246,0.45);
+      box-shadow: 0 4px 15px rgba(22,163,74,0.45);
       display: flex; align-items: center; justify-content: center;
       opacity: 0; transform: translateY(12px);
       transition: opacity .3s, transform .3s;
       z-index: 99;
     }
     #back-to-top.visible { opacity: 1; transform: translateY(0); }
-    #back-to-top:hover { transform: translateY(-3px); box-shadow: 0 6px 22px rgba(59,130,246,0.6); }
+    #back-to-top:hover { transform: translateY(-3px); box-shadow: 0 6px 22px rgba(22,163,74,0.6); }
 
     /* ── CONTACT FORM LAYOUT ── */
     .contact-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 3rem; align-items: start; }
@@ -790,7 +797,7 @@
       transition: border-color .2s; outline: none;
     }
     .form-group input:focus,
-    .form-group textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(59,130,246,0.1); }
+    .form-group textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(22,163,74,0.1); }
     .form-group textarea { resize: vertical; min-height: 110px; }
     .form-submit {
       width: 100%; padding: 12px; border: none; border-radius: 8px;
@@ -801,40 +808,40 @@
     .form-submit:hover { opacity: 0.88; transform: translateY(-1px); }
     .form-note { font-size: 0.78rem; color: var(--muted); margin-top: 0.75rem; text-align: center; }
 
-    /* ── CUSTOM CURSOR (desktop only) ── */
+    /* ── CUSTOM CURSOR (desktop only) ── CAD-style snap-point crosshair */
     @media (pointer: fine) {
       * { cursor: none !important; }
       #cursor-dot {
-        position: fixed; width: 8px; height: 8px; border-radius: 50%;
-        background: #3b82f6; pointer-events: none; z-index: 99999;
-        transform: translate(-50%,-50%);
+        position: fixed; width: 8px; height: 8px; border-radius: 1.5px;
+        background: #16a34a; pointer-events: none; z-index: 99999;
+        transform: translate(-50%,-50%) rotate(45deg);
         transition: width .15s, height .15s, background .15s;
-        box-shadow: 0 0 8px #3b82f6, 0 0 16px rgba(59,130,246,0.5);
+        box-shadow: 0 0 8px #16a34a, 0 0 16px rgba(22,163,74,0.5);
       }
       #cursor-ring {
-        position: fixed; width: 34px; height: 34px; border-radius: 50%;
-        border: 1.5px solid rgba(59,130,246,0.6); pointer-events: none; z-index: 99998;
-        transform: translate(-50%,-50%);
+        position: fixed; width: 34px; height: 34px; border-radius: 6px;
+        border: 1.5px dashed rgba(22,163,74,0.6); pointer-events: none; z-index: 99998;
+        transform: translate(-50%,-50%) rotate(45deg);
         transition: transform .08s linear, width .2s, height .2s, border-color .2s;
       }
-      #cursor-dot.clicking { width: 5px; height: 5px; background: #a78bfa; }
-      #cursor-ring.clicking { width: 44px; height: 44px; border-color: #a78bfa; }
+      #cursor-dot.clicking { width: 5px; height: 5px; background: #6ee7b7; }
+      #cursor-ring.clicking { width: 44px; height: 44px; border-radius: 50%; border-color: #6ee7b7; }
     }
 
     /* ── AI CHAT WIDGET ── */
     #ai-chat-btn {
       position: fixed; bottom: 5rem; right: 1.5rem; z-index: 999;
       width: 58px; height: 58px; border-radius: 50%; border: none;
-      background: linear-gradient(135deg,#7c3aed,#3b82f6);
-      box-shadow: 0 4px 20px rgba(124,58,237,0.55);
+      background: linear-gradient(135deg,#059669,#16a34a);
+      box-shadow: 0 4px 20px rgba(5,150,105,0.55);
       display: flex; align-items: center; justify-content: center;
       cursor: pointer; animation: chat-pulse 2.5s ease-in-out infinite;
       transition: transform .2s;
     }
     #ai-chat-btn:hover { transform: scale(1.1); }
     @keyframes chat-pulse {
-      0%,100% { box-shadow: 0 4px 20px rgba(124,58,237,0.55); }
-      50%      { box-shadow: 0 4px 32px rgba(59,130,246,0.8); }
+      0%,100% { box-shadow: 0 4px 20px rgba(5,150,105,0.55); }
+      50%      { box-shadow: 0 4px 32px rgba(22,163,74,0.8); }
     }
     #ai-chat-btn svg { width: 28px; height: 28px; color: #fff; }
     #ai-chat-window {
@@ -849,7 +856,7 @@
     }
     #ai-chat-window.open { transform: scale(1) translateY(0); opacity: 1; pointer-events: all; }
     .chat-head {
-      background: linear-gradient(135deg,#7c3aed,#3b82f6);
+      background: linear-gradient(135deg,#059669,#16a34a);
       padding: 0.9rem 1rem; display: flex; align-items: center; gap: 0.6rem;
     }
     .chat-head-avatar {
@@ -874,8 +881,8 @@
       font-size: 0.83rem; line-height: 1.45; animation: bubble-in .2s ease;
     }
     @keyframes bubble-in { from { opacity:0; transform: translateY(6px); } to { opacity:1; transform:none; } }
-    .chat-bubble.ai { background: rgba(124,58,237,0.12); color: var(--text); border-bottom-left-radius: 4px; align-self: flex-start; }
-    .chat-bubble.user { background: linear-gradient(135deg,#7c3aed,#3b82f6); color:#fff; border-bottom-right-radius:4px; align-self:flex-end; }
+    .chat-bubble.ai { background: rgba(5,150,105,0.12); color: var(--text); border-bottom-left-radius: 4px; align-self: flex-start; }
+    .chat-bubble.user { background: linear-gradient(135deg,#059669,#16a34a); color:#fff; border-bottom-right-radius:4px; align-self:flex-end; }
     .chat-typing { display: flex; gap: 4px; align-items: center; padding: 0.55rem 0.85rem; }
     .chat-typing span { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); animation: typing-dot 1.2s infinite; }
     .chat-typing span:nth-child(2) { animation-delay: .2s; }
@@ -883,20 +890,20 @@
     @keyframes typing-dot { 0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-5px)} }
     .chat-suggestions { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0 1rem 0.6rem; }
     .chat-chip {
-      font-size: 0.72rem; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(124,58,237,0.4);
-      color: #a78bfa; background: rgba(124,58,237,0.08); cursor: pointer; transition: background .15s;
+      font-size: 0.72rem; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(5,150,105,0.4);
+      color: #6ee7b7; background: rgba(5,150,105,0.08); cursor: pointer; transition: background .15s;
     }
-    .chat-chip:hover { background: rgba(124,58,237,0.2); }
+    .chat-chip:hover { background: rgba(5,150,105,0.2); }
     .chat-input-row { display: flex; gap: 0.5rem; padding: 0.75rem 1rem; border-top: 1px solid var(--border); }
     .chat-input-row input {
       flex: 1; background: var(--primary); border: 1px solid var(--border);
       border-radius: 8px; padding: 7px 10px; color: var(--text);
       font-size: 0.82rem; outline: none; font-family: inherit;
     }
-    .chat-input-row input:focus { border-color: #7c3aed; }
+    .chat-input-row input:focus { border-color: #059669; }
     .chat-send-btn {
       width: 34px; height: 34px; border-radius: 8px; border: none;
-      background: linear-gradient(135deg,#7c3aed,#3b82f6); color:#fff;
+      background: linear-gradient(135deg,#059669,#16a34a); color:#fff;
       cursor: pointer; display: flex; align-items: center; justify-content: center;
       flex-shrink:0; transition: opacity .15s;
     }
@@ -922,13 +929,13 @@
       position: relative; width: min(520px, 92vw); height: min(420px, 70vh);
       border-radius: 20px; overflow: hidden;
       background: radial-gradient(ellipse at 50% 40%, #0a0a2e 0%, #000010 60%, #000 100%);
-      border: 1px solid rgba(124,58,237,0.35);
+      border: 1px solid rgba(5,150,105,0.35);
       display: flex; align-items: center; justify-content: center;
     }
     #sent-canvas { position: absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; }
     .sent-ring {
       position: absolute; border-radius: 50%;
-      border: 1px solid rgba(124,58,237,0.18);
+      border: 1px solid rgba(5,150,105,0.18);
       animation: s-ripple 6s linear infinite;
       pointer-events: none; top: 50%; left: 50%;
       transform: translate(-50%,-50%);
@@ -943,18 +950,18 @@
       text-align: center; padding: 1.5rem;
     }
     .sent-brain {
-      filter: drop-shadow(0 0 18px #7c3aed) drop-shadow(0 0 40px #3b82f6);
+      filter: drop-shadow(0 0 18px #059669) drop-shadow(0 0 40px #16a34a);
       animation: brain-pulse 3s ease-in-out infinite;
     }
     @keyframes brain-pulse {
-      0%,100% { filter: drop-shadow(0 0 18px #7c3aed) drop-shadow(0 0 40px #3b82f6); transform: scale(1); }
-      50%      { filter: drop-shadow(0 0 30px #a855f7) drop-shadow(0 0 60px #60a5fa); transform: scale(1.05); }
+      0%,100% { filter: drop-shadow(0 0 18px #059669) drop-shadow(0 0 40px #16a34a); transform: scale(1); }
+      50%      { filter: drop-shadow(0 0 30px #86efac) drop-shadow(0 0 60px #4ade80); transform: scale(1.05); }
     }
     .sent-title { font-size: 1.6rem; font-weight: 800; color: #fff; }
     .sent-sub   { font-size: 0.95rem; color: #a5b4fc; max-width: 300px; }
     .sent-close {
       margin-top: 0.5rem; padding: 10px 32px; border-radius: 8px; border: none; cursor: pointer;
-      background: linear-gradient(135deg,#7c3aed,#3b82f6); color: #fff;
+      background: linear-gradient(135deg,#059669,#16a34a); color: #fff;
       font-size: 0.9rem; font-weight: 600; letter-spacing: 0.03em;
       transition: opacity .2s, transform .2s;
     }
@@ -990,8 +997,8 @@
     }
 
     /* ── DOWNLOAD RESUME BTN ── */
-    .btn-download { background: rgba(59,130,246,0.1); color: var(--accent); border: 1px solid rgba(59,130,246,0.3); }
-    .btn-download:hover { background: rgba(59,130,246,0.2); transform: translateY(-2px); }
+    .btn-download { background: rgba(22,163,74,0.1); color: var(--accent); border: 1px solid rgba(22,163,74,0.3); }
+    .btn-download:hover { background: rgba(22,163,74,0.2); transform: translateY(-2px); }
 
     @media (max-width: 768px) {
       .contact-layout { grid-template-columns: 1fr; }
@@ -1055,31 +1062,61 @@
       <svg class="hero-brain-svg" viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="hb-bg1" x1="0" y1="0" x2="110" y2="110" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#2563eb"/>
+            <stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#16a34a"/>
           </linearGradient>
           <linearGradient id="hb-gline" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#60a5fa"/>
+            <stop offset="0%" stop-color="#6ee7b7"/><stop offset="100%" stop-color="#4ade80"/>
           </linearGradient>
           <radialGradient id="hb-glow1" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.5"/>
-            <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+            <stop offset="0%" stop-color="#059669" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
           </radialGradient>
         </defs>
         <circle cx="55" cy="55" r="52" fill="url(#hb-glow1)" opacity="0.3"/>
         <circle cx="55" cy="55" r="50" fill="rgba(13,13,43,0.15)" stroke="url(#hb-bg1)" stroke-width="1.5"/>
-        <g fill="none" stroke="url(#hb-gline)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M55 30 v8 M55 72 v8 M30 55 h8 M72 55 h8 M37.5 37.5 l5.6 5.6 M66.8 66.8 l5.6 5.6 M37.5 72.5 l5.6 -5.6 M66.8 43.2 l5.6 -5.6"/>
+
+        <!-- large gear -->
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 45 60" to="360 45 60" dur="26s" repeatCount="indefinite"/>
+          <circle cx="45" cy="60" r="19" fill="rgba(5,150,105,0.08)" stroke="url(#hb-bg1)" stroke-width="2"/>
+          <g fill="url(#hb-bg1)">
+            <rect x="42" y="34" width="6" height="8" rx="1.5"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(36 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(72 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(108 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(144 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(180 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(216 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(252 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(288 45 60)"/>
+            <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(324 45 60)"/>
+          </g>
+          <circle cx="45" cy="60" r="6" fill="rgba(5,150,105,0.3)" stroke="#6ee7b7" stroke-width="1.5"/>
+          <circle cx="45" cy="60" r="2.2" fill="#a7f3d0"/>
         </g>
-        <circle cx="55" cy="55" r="22" fill="none" stroke="url(#hb-bg1)" stroke-width="2"/>
-        <circle cx="55" cy="55" r="11" fill="rgba(124,58,237,0.25)" stroke="#a78bfa" stroke-width="1.5"/>
-        <circle cx="55" cy="55" r="4" fill="#c4b5fd"/>
-        <circle cx="55" cy="33" r="3" fill="#60a5fa" opacity="0.85"/>
-        <circle cx="77" cy="55" r="3" fill="#818cf8" opacity="0.85"/>
-        <circle cx="55" cy="77" r="3" fill="#a78bfa" opacity="0.85"/>
-        <circle cx="33" cy="55" r="3" fill="#60a5fa" opacity="0.85"/>
-        <circle cx="55" cy="55" r="16" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.5">
-          <animate attributeName="r" values="13;19;13" dur="2.5s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.6;0;0.6" dur="2.5s" repeatCount="indefinite"/>
+
+        <!-- small gear -->
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360 78 32" to="0 78 32" dur="18s" repeatCount="indefinite"/>
+          <circle cx="78" cy="32" r="12" fill="rgba(74,222,128,0.08)" stroke="url(#hb-gline)" stroke-width="1.6"/>
+          <g fill="url(#hb-gline)">
+            <rect x="76" y="14.5" width="4" height="6" rx="1"/>
+            <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(45 78 32)"/>
+            <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(90 78 32)"/>
+            <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(135 78 32)"/>
+            <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(180 78 32)"/>
+            <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(225 78 32)"/>
+            <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(270 78 32)"/>
+            <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(315 78 32)"/>
+          </g>
+          <circle cx="78" cy="32" r="3.5" fill="#34d399"/>
+          <circle cx="78" cy="32" r="1.4" fill="#a7f3d0"/>
+        </g>
+
+        <!-- ambient pulse -->
+        <circle cx="45" cy="60" r="16" fill="none" stroke="#6ee7b7" stroke-width="1" opacity="0.5">
+          <animate attributeName="r" values="13;22;13" dur="3s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.5;0;0.5" dur="3s" repeatCount="indefinite"/>
         </circle>
       </svg>
     </div>
@@ -1090,7 +1127,9 @@
 
     <div class="hero-content">
       <div class="hero-photo">
-        <img src="photo.jpeg" alt="Shubham Srivastava — Manager, Process Engineering & Capital Equipment based in New Delhi, India" loading="eager" fetchpriority="high" />
+        <div class="hero-photo-inner">
+          <img src="photo.jpeg" alt="Shubham Srivastava — Manager, Process Engineering & Capital Equipment based in New Delhi, India" loading="eager" fetchpriority="high" />
+        </div>
       </div>
       <div class="hero-text">
         <span class="hero-badge">Available for Opportunities</span><span class="freelance-badge"><span class="pulse-dot"></span>Open to Relocation</span>
@@ -1161,7 +1200,7 @@
       </div>
       <div class="about-highlights">
         <div class="highlight-card">
-          <span class="highlight-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><circle cx="17.5" cy="17.5" r="3.5"/></svg></span>
+          <span class="highlight-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="18.5" width="19" height="2.5" rx="1"/><line x1="6" y1="18.5" x2="6" y2="13"/><circle cx="6" cy="11.5" r="1.6"/><line x1="6" y1="11.5" x2="13" y2="7"/><circle cx="13" cy="7" r="1.6"/><path d="M13 7l3.2-1.6M13 7l1.6 3"/></svg></span>
           <div>
             <h4>Capital Equipment Projects</h4>
             <p>Leading projects from concept design to production — specifications, supplier selection, FAT/SAT &amp; commissioning</p>
@@ -1578,35 +1617,35 @@
       <div class="cert-edu-col">
         <h3>Certifications &amp; Training</h3>
         <div class="cert-item">
-          <div class="cert-badge">🟢</div>
+          <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></div>
           <div class="cert-info">
             <h4>Six Sigma Green Belt Certification</h4>
             <p>Lean &amp; Six Sigma methodology — Udemy</p>
           </div>
         </div>
         <div class="cert-item">
-          <div class="cert-badge">🏭</div>
+          <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V11l5 4v-4l5 4V8l5 4v9z"/><line x1="3" y1="21" x2="21" y2="21"/><line x1="7" y1="21" x2="7" y2="17"/><line x1="13" y1="21" x2="13" y2="17"/></svg></div>
           <div class="cert-info">
             <h4>Lean Manufacturing Certification</h4>
             <p>Lean tools &amp; continuous improvement — Udemy</p>
           </div>
         </div>
         <div class="cert-item">
-          <div class="cert-badge">⏱️</div>
+          <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/><path d="M12 2v3"/></svg></div>
           <div class="cert-info">
             <h4>Basic MOST (Maynard Operation Sequence Technique)</h4>
             <p>UMAS, Pune — Affiliated with Maynard, USA</p>
           </div>
         </div>
         <div class="cert-item">
-          <div class="cert-badge">✅</div>
+          <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
           <div class="cert-info">
             <h4>Certified Lead Auditor</h4>
             <p>ISO/TS 16949, ISO 9001:2015, ISO 45001:2018, OHSAS 18001</p>
           </div>
         </div>
         <div class="cert-item">
-          <div class="cert-badge">🤖</div>
+          <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/><line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/></svg></div>
           <div class="cert-info">
             <h4>Industry 4.0 &amp; Factory Digitization Training</h4>
             <p>Smart manufacturing &amp; digital transformation</p>
@@ -1752,31 +1791,61 @@
         <svg class="sent-brain" width="100" height="100" viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="s-bg1" x1="0" y1="0" x2="110" y2="110" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#2563eb"/>
+              <stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#16a34a"/>
             </linearGradient>
             <linearGradient id="s-gline" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#60a5fa"/>
+              <stop offset="0%" stop-color="#6ee7b7"/><stop offset="100%" stop-color="#4ade80"/>
             </linearGradient>
             <radialGradient id="s-glow1" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.5"/>
-              <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+              <stop offset="0%" stop-color="#059669" stop-opacity="0.5"/>
+              <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
             </radialGradient>
           </defs>
           <circle cx="55" cy="55" r="52" fill="url(#s-glow1)" opacity="0.4"/>
           <circle cx="55" cy="55" r="50" fill="#0d0d2b" stroke="url(#s-bg1)" stroke-width="1.5"/>
-          <g fill="none" stroke="url(#s-gline)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M55 30 v8 M55 72 v8 M30 55 h8 M72 55 h8 M37.5 37.5 l5.6 5.6 M66.8 66.8 l5.6 5.6 M37.5 72.5 l5.6 -5.6 M66.8 43.2 l5.6 -5.6"/>
+
+          <!-- large gear -->
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0 45 60" to="360 45 60" dur="26s" repeatCount="indefinite"/>
+            <circle cx="45" cy="60" r="19" fill="rgba(5,150,105,0.08)" stroke="url(#s-bg1)" stroke-width="2"/>
+            <g fill="url(#s-bg1)">
+              <rect x="42" y="34" width="6" height="8" rx="1.5"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(36 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(72 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(108 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(144 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(180 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(216 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(252 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(288 45 60)"/>
+              <rect x="42" y="34" width="6" height="8" rx="1.5" transform="rotate(324 45 60)"/>
+            </g>
+            <circle cx="45" cy="60" r="6" fill="rgba(5,150,105,0.3)" stroke="#6ee7b7" stroke-width="1.5"/>
+            <circle cx="45" cy="60" r="2.2" fill="#a7f3d0"/>
           </g>
-          <circle cx="55" cy="55" r="22" fill="none" stroke="url(#s-bg1)" stroke-width="2"/>
-          <circle cx="55" cy="55" r="11" fill="rgba(124,58,237,0.25)" stroke="#a78bfa" stroke-width="1.5"/>
-          <circle cx="55" cy="55" r="4" fill="#c4b5fd"/>
-          <circle cx="55" cy="33" r="3" fill="#60a5fa" opacity="0.85"/>
-          <circle cx="77" cy="55" r="3" fill="#818cf8" opacity="0.85"/>
-          <circle cx="55" cy="77" r="3" fill="#a78bfa" opacity="0.85"/>
-          <circle cx="33" cy="55" r="3" fill="#60a5fa" opacity="0.85"/>
-          <circle cx="55" cy="55" r="16" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.5">
-            <animate attributeName="r" values="13;19;13" dur="2.5s" repeatCount="indefinite"/>
-            <animate attributeName="opacity" values="0.6;0;0.6" dur="2.5s" repeatCount="indefinite"/>
+
+          <!-- small gear -->
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="360 78 32" to="0 78 32" dur="18s" repeatCount="indefinite"/>
+            <circle cx="78" cy="32" r="12" fill="rgba(74,222,128,0.08)" stroke="url(#s-gline)" stroke-width="1.6"/>
+            <g fill="url(#s-gline)">
+              <rect x="76" y="14.5" width="4" height="6" rx="1"/>
+              <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(45 78 32)"/>
+              <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(90 78 32)"/>
+              <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(135 78 32)"/>
+              <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(180 78 32)"/>
+              <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(225 78 32)"/>
+              <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(270 78 32)"/>
+              <rect x="76" y="14.5" width="4" height="6" rx="1" transform="rotate(315 78 32)"/>
+            </g>
+            <circle cx="78" cy="32" r="3.5" fill="#34d399"/>
+            <circle cx="78" cy="32" r="1.4" fill="#a7f3d0"/>
+          </g>
+
+          <!-- ambient pulse -->
+          <circle cx="45" cy="60" r="16" fill="none" stroke="#6ee7b7" stroke-width="1" opacity="0.5">
+            <animate attributeName="r" values="13;22;13" dur="3s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.5;0;0.5" dur="3s" repeatCount="indefinite"/>
           </circle>
         </svg>
         <div class="sent-title">Message Sent!</div>
@@ -1908,6 +1977,7 @@
       const ctx = canvas.getContext('2d');
       const hero = document.getElementById('home');
       let W, H, particles, nodes, raf;
+      const GRID = 48;
 
       function isLight() { return document.body.classList.contains('light'); }
 
@@ -1921,7 +1991,7 @@
 
       function init() {
         const light = isLight();
-        particles = Array.from({length: 90}, () => ({
+        particles = Array.from({length: 70}, () => ({
           x: rand(0, W), y: rand(0, H),
           vx: rand(-0.3, 0.3), vy: rand(-0.5, -0.1),
           r: rand(1, 2.5),
@@ -1929,45 +1999,39 @@
           color: Math.random() > 0.5 ? 0 : 1,
           life: rand(0, 1), speed: rand(0.003, 0.008)
         }));
-        nodes = Array.from({length: 25}, () => ({
-          x: rand(20, W - 20), y: rand(20, H - 20),
-          r: rand(1.5, 3.5),
-          alpha: rand(0.3, light ? 0.55 : 0.7),
+        const cols = Math.max(1, Math.floor(W / GRID));
+        const rows = Math.max(1, Math.floor(H / GRID));
+        nodes = Array.from({length: 14}, () => ({
+          x: Math.round(rand(0, cols)) * GRID,
+          y: Math.round(rand(0, rows)) * GRID,
+          r: rand(1.5, 3),
+          alpha: rand(0.3, light ? 0.5 : 0.65),
           pulse: rand(0, Math.PI * 2)
         }));
       }
 
       function colors() {
         return isLight()
-          ? { p0: '109,40,217', p1: '37,99,235', conn0: '109,40,217', conn1: '37,99,235' }
-          : { p0: '124,58,237', p1: '59,130,246', conn0: '124,58,237', conn1: '59,130,246' };
+          ? { p0: '4,120,87', p1: '22,163,74', conn0: '4,120,87', conn1: '22,163,74' }
+          : { p0: '5,150,105', p1: '22,163,74', conn0: '5,150,105', conn1: '22,163,74' };
       }
 
       function draw() {
         ctx.clearRect(0, 0, W, H);
         const c = colors();
+        const light = isLight();
 
-        // connections
-        for (let i = 0; i < nodes.length; i++) {
-          for (let j = i + 1; j < nodes.length; j++) {
-            const dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y;
-            const dist = Math.sqrt(dx*dx + dy*dy);
-            if (dist < 150) {
-              const a = (1 - dist / 150) * (isLight() ? 0.18 : 0.25);
-              const g = ctx.createLinearGradient(nodes[i].x, nodes[i].y, nodes[j].x, nodes[j].y);
-              g.addColorStop(0, `rgba(${c.conn0},${a})`);
-              g.addColorStop(1, `rgba(${c.conn1},${a})`);
-              ctx.beginPath();
-              ctx.moveTo(nodes[i].x, nodes[i].y);
-              ctx.lineTo(nodes[j].x, nodes[j].y);
-              ctx.strokeStyle = g;
-              ctx.lineWidth = 0.8;
-              ctx.stroke();
-            }
-          }
+        // blueprint grid — nods to plant-layout / AutoCAD drawings
+        ctx.strokeStyle = `rgba(${c.conn1},${light ? 0.07 : 0.09})`;
+        ctx.lineWidth = 1;
+        for (let x = 0; x <= W; x += GRID) {
+          ctx.beginPath(); ctx.moveTo(x + 0.5, 0); ctx.lineTo(x + 0.5, H); ctx.stroke();
+        }
+        for (let y = 0; y <= H; y += GRID) {
+          ctx.beginPath(); ctx.moveTo(0, y + 0.5); ctx.lineTo(W, y + 0.5); ctx.stroke();
         }
 
-        // nodes
+        // process-point markers on the grid
         nodes.forEach(n => {
           n.pulse += 0.03;
           const s = 0.85 + Math.sin(n.pulse) * 0.15;
@@ -2117,7 +2181,7 @@
         const y = (e.clientY - r.top) / r.height;
         const tx = (y - 0.5) * 14, ty = (0.5 - x) * 14;
         card.style.transform = `perspective(700px) rotateX(${tx}deg) rotateY(${ty}deg) translateY(-6px) scale(1.02)`;
-        card.style.boxShadow = `0 20px 40px rgba(59,130,246,0.2)`;
+        card.style.boxShadow = `0 20px 40px rgba(22,163,74,0.2)`;
       });
       card.addEventListener('mouseleave', () => {
         card.style.transform = '';
@@ -2155,41 +2219,35 @@
       const ctx = canvas.getContext('2d');
       const box = canvas.parentElement;
       let W, H, particles, nodes;
+      const GRID = 38;
       function rand(a,b){ return a + Math.random()*(b-a); }
       function resize(){
         W = canvas.width  = box.offsetWidth;
         H = canvas.height = box.offsetHeight;
-        particles = Array.from({length:70},()=>({
+        particles = Array.from({length:60},()=>({
           x:rand(0,W),y:rand(0,H),vx:rand(-0.3,0.3),vy:rand(-0.5,-0.1),
           r:rand(1,2.5),alpha:rand(0.2,0.8),
-          c:Math.random()>0.5?'124,58,237':'59,130,246',
+          c:Math.random()>0.5?'5,150,105':'22,163,74',
           life:rand(0,1),speed:rand(0.003,0.008)
         }));
-        nodes = Array.from({length:20},()=>({
-          x:rand(20,W-20),y:rand(20,H-20),
-          r:rand(1.5,3.5),alpha:rand(0.3,0.7),pulse:rand(0,Math.PI*2)
+        const cols = Math.max(1, Math.floor(W / GRID));
+        const rows = Math.max(1, Math.floor(H / GRID));
+        nodes = Array.from({length:10},()=>({
+          x:Math.round(rand(0,cols))*GRID,
+          y:Math.round(rand(0,rows))*GRID,
+          r:rand(1.5,3),alpha:rand(0.3,0.7),pulse:rand(0,Math.PI*2)
         }));
       }
       function draw(){
         ctx.clearRect(0,0,W,H);
-        for(let i=0;i<nodes.length;i++){
-          for(let j=i+1;j<nodes.length;j++){
-            const dx=nodes[i].x-nodes[j].x, dy=nodes[i].y-nodes[j].y;
-            const d=Math.sqrt(dx*dx+dy*dy);
-            if(d<130){
-              const a=(1-d/130)*0.25;
-              const g=ctx.createLinearGradient(nodes[i].x,nodes[i].y,nodes[j].x,nodes[j].y);
-              g.addColorStop(0,`rgba(124,58,237,${a})`);
-              g.addColorStop(1,`rgba(59,130,246,${a})`);
-              ctx.beginPath();ctx.moveTo(nodes[i].x,nodes[i].y);ctx.lineTo(nodes[j].x,nodes[j].y);
-              ctx.strokeStyle=g;ctx.lineWidth=0.8;ctx.stroke();
-            }
-          }
-        }
+        ctx.strokeStyle = 'rgba(22,163,74,0.1)';
+        ctx.lineWidth = 1;
+        for(let x=0;x<=W;x+=GRID){ ctx.beginPath();ctx.moveTo(x+0.5,0);ctx.lineTo(x+0.5,H);ctx.stroke(); }
+        for(let y=0;y<=H;y+=GRID){ ctx.beginPath();ctx.moveTo(0,y+0.5);ctx.lineTo(W,y+0.5);ctx.stroke(); }
         nodes.forEach(n=>{
           n.pulse+=0.03;
           const s=0.85+Math.sin(n.pulse)*0.15;
-          const nc=Math.sin(n.pulse)>0?'124,58,237':'59,130,246';
+          const nc=Math.sin(n.pulse)>0?'5,150,105':'22,163,74';
           ctx.beginPath();ctx.arc(n.x,n.y,n.r*s,0,Math.PI*2);
           ctx.fillStyle=`rgba(${nc},${n.alpha})`;ctx.fill();
           ctx.beginPath();ctx.arc(n.x,n.y,n.r*s+4,0,Math.PI*2);
