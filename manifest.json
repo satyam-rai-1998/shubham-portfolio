@@ -1,0 +1,26 @@
+{
+  "name": "Shubham Srivastava | Manager - Process Engineering & Capital Equipment",
+  "short_name": "Shubham Srivastava",
+  "description": "Portfolio of Shubham Srivastava — Manager, Process Engineering & Capital Equipment based in New Delhi, India.",
+  "start_url": "/portfolio/",
+  "scope": "/portfolio/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "photo.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "photo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
